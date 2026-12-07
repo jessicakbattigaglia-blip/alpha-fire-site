@@ -4,255 +4,373 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alpha Fire | Gestão e Prevenção Contra Incêndio</title>
-<meta name="description" content="Alpha Fire - Soluções em prevenção e combate a incêndios, extintores, brigadas, inspeções, AVCB e CLCB.">
+<title>Alpha Fire | Prevenção e Combate a Incêndios</title>
+<meta name="description" content="Alpha Fire - Gestão e prevenção contra incêndios. Extintores, brigada, inspeções, AVCB e CLCB.">
+
 <style>
 :root {
-  --red:#c92327;
-  --dark:#15191e;
-  --gray:#f3f4f6;
-  --white:#fff;
+  --red: #c92327;
+  --dark: #15191e;
+  --light: #f5f5f5;
+  --white: #fff;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#24272b;line-height:1.6}
-header{
- background:#15191e;
- padding:14px 7%;
- display:flex;align-items:center;justify-content:space-between;
- position:sticky;top:0;z-index:10;
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:#292929;
+  line-height:1.6;
 }
-.logo img{width:205px;height:75px;object-fit:contain}
-nav{display:flex;gap:25px}
-nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
-nav a:hover{color:#ed3438}
-.hero{
- min-height:570px;
- display:flex;align-items:center;
- padding:75px 8%;
- color:white;
- background:linear-gradient(90deg,rgba(12,15,19,.95),rgba(12,15,19,.48)),
- url('https://images.pexels.com/photos/36547309/pexels-photo-36547309/free-photo-of-fire-safety-training-outdoor-drill-with-extinguisher.jpeg?auto=compress&dpr=1&w=1600') center/cover;
+header {
+  background:var(--dark);
+  padding:12px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
 }
-.hero-content{max-width:680px}
-.tag{color:#ff6265;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
-.hero h1{font-size:48px;line-height:1.15;margin:18px 0}
-.hero p{font-size:19px;color:#eee;margin-bottom:28px}
-.btn{
- display:inline-block;background:var(--red);color:white;
- padding:15px 25px;border-radius:5px;text-decoration:none;
- font-weight:bold;transition:.2s
+.logo img {
+  width:230px;
+  height:85px;
+  object-fit:contain;
 }
-.btn:hover{background:#a7191d;transform:translateY(-2px)}
-section{padding:75px 8%}
-.section-title{text-align:center;margin-bottom:42px}
-.section-title span{color:var(--red);font-weight:bold;text-transform:uppercase;letter-spacing:2px}
-.section-title h2{font-size:34px;color:var(--dark);margin-top:8px}
-.about{background:white}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about h2{font-size:32px;margin-bottom:18px;color:var(--dark)}
-.about p{margin-bottom:15px;color:#555}
-.about-image{
- min-height:350px;border-radius:12px;
- background:linear-gradient(0deg,rgba(0,0,0,.2),transparent),
- url('https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=1000&q=85') center/cover;
+nav {
+  display:flex;
+  gap:25px;
 }
-.services{background:var(--gray)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{
- background:white;padding:30px 25px;border-radius:10px;
- border-bottom:4px solid var(--red);
- box-shadow:0 5px 20px rgba(0,0,0,.06);
- transition:.2s
+nav a {
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:14px;
 }
-.card:hover{transform:translateY(-5px)}
-.card .symbol{font-size:34px;margin-bottom:15px}
-.card h3{color:var(--dark);margin-bottom:10px;font-size:20px}
-.card p{color:#666;font-size:15px}
-.training{background:#191d22;color:white}
-.training-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.training h2{font-size:34px;margin-bottom:18px}
-.training p{color:#ddd;margin-bottom:18px}
-.training-image{
- min-height:370px;border-radius:12px;
- background:url('https://images.pexels.com/photos/36547309/pexels-photo-36547309/free-photo-of-fire-safety-training-outdoor-drill-with-extinguisher.jpeg?auto=compress&dpr=1&w=1200') center/cover;
+nav a:hover {color:#ff5559}
+
+.hero {
+  min-height:620px;
+  display:flex;
+  align-items:center;
+  padding:70px 8%;
+  color:white;
+  background:
+    linear-gradient(90deg,rgba(12,15,19,.95),rgba(12,15,19,.48)),
+    url('assets/alpha-fire-profissional.png') center 42%/cover no-repeat;
 }
-.training ul{list-style:none;margin:20px 0}
-.training li{margin:10px 0}
-.training li:before{content:"✓";color:#ff5559;font-weight:bold;margin-right:10px}
-.differentials{background:white}
-.differentials-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
-.differential{padding:20px}
-.differential strong{display:block;font-size:19px;margin-bottom:8px}
-.differential p{color:#666;font-size:14px}
-.contact{background:#f2f3f5;text-align:center}
-.contact h2{font-size:34px;margin-bottom:15px}
-.contact p{margin-bottom:25px;color:#555}
-.contact-info{margin-top:28px;line-height:2}
-footer{background:#15191e;color:#bbb;text-align:center;padding:30px 15px;font-size:14px}
-.whatsapp{
- position:fixed;right:22px;bottom:22px;background:#20bd63;color:white;
- padding:15px 20px;border-radius:40px;text-decoration:none;
- font-weight:bold;box-shadow:0 4px 15px #0004;z-index:20
+.hero-content {max-width:680px}
+.tag {
+  color:#ff5559;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-weight:bold;
 }
-@media(max-width:800px){
- header{flex-direction:column;gap:12px}
- nav{flex-wrap:wrap;justify-content:center;gap:14px}
- .hero{min-height:500px;padding:55px 7%}
- .hero h1{font-size:36px}
- .about-grid,.training-grid{grid-template-columns:1fr}
- .cards{grid-template-columns:1fr 1fr}
- .differentials-grid{grid-template-columns:1fr 1fr}
+.hero h1 {
+  font-size:48px;
+  line-height:1.15;
+  margin:20px 0;
 }
-@media(max-width:500px){
- .cards{grid-template-columns:1fr}
- section{padding:55px 6%}
- .hero h1{font-size:32px}
- .section-title h2{font-size:27px}
+.hero p {
+  font-size:19px;
+  margin-bottom:30px;
+  color:#eee;
+}
+.btn {
+  display:inline-block;
+  background:var(--red);
+  color:white;
+  padding:15px 25px;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.btn:hover {background:#a7191d}
+
+section {padding:80px 8%}
+.section-title {
+  text-align:center;
+  margin-bottom:45px;
+}
+.section-title h2 {
+  font-size:34px;
+  color:var(--dark);
+  margin-top:8px;
+}
+.section-title p {color:#666;margin-top:10px}
+
+.about-grid,.training-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+}
+.about h2,.training h2 {
+  font-size:34px;
+  margin:12px 0 20px;
+}
+.about p,.training p {margin-bottom:16px;color:#666}
+.about-image {
+  min-height:390px;
+  border-radius:12px;
+  background:url('https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?auto=format&fit=crop&w=1000&q=85') center/cover;
+}
+
+.services {background:var(--light)}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.card {
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  border-bottom:4px solid var(--red);
+  box-shadow:0 5px 20px #0000000c;
+}
+.card .symbol {font-size:36px;margin-bottom:12px}
+.card h3 {font-size:20px;margin-bottom:10px}
+.card p {color:#666;font-size:15px}
+
+.training {
+  background:var(--dark);
+  color:white;
+}
+.training h2 {color:white}
+.training p {color:#ddd}
+.training-image {
+  min-height:390px;
+  border-radius:12px;
+  background:url('https://images.unsplash.com/photo-1599708153386-62bf9f03e3c8?auto=format&fit=crop&w=1100&q=85') center/cover;
+}
+.training ul {list-style:none;margin:20px 0}
+.training li {margin:12px 0}
+.training li:before {
+  content:"✓";
+  color:#ff5559;
+  font-weight:bold;
+  margin-right:12px;
+}
+
+.differentials-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+  text-align:center;
+}
+.differential {padding:20px}
+.differential h3 {margin-bottom:10px}
+.differential p {font-size:14px;color:#666}
+
+.contact {
+  background:#f2f3f5;
+  text-align:center;
+}
+.contact h2 {font-size:34px;margin:12px 0}
+.contact p {margin:10px;color:#555}
+.contact-info {margin-top:25px}
+
+footer {
+  background:#15191e;
+  color:#bbb;
+  text-align:center;
+  padding:30px 15px;
+  font-size:14px;
+}
+.whatsapp {
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  background:#20bd63;
+  color:white;
+  padding:15px 20px;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:bold;
+  z-index:200;
+  box-shadow:0 4px 15px #0004;
+}
+
+@media(max-width:800px) {
+  header {flex-direction:column;gap:10px}
+  nav {flex-wrap:wrap;justify-content:center;gap:14px}
+  .hero {min-height:520px;padding:55px 7%}
+  .hero h1 {font-size:36px}
+  .about-grid,.training-grid {grid-template-columns:1fr}
+  .cards {grid-template-columns:1fr 1fr}
+  .differentials-grid {grid-template-columns:1fr 1fr}
+}
+@media(max-width:500px) {
+  .cards {grid-template-columns:1fr}
+  section {padding:55px 6%}
+  .hero h1 {font-size:32px}
+  .logo img {width:200px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <a class="logo" href="#">
-  <img src="assets/logo-alpha-fire.jpg" alt="Alpha Fire">
- </a>
- <nav>
-  <a href="#inicio">Início</a>
-  <a href="#empresa">Empresa</a>
-  <a href="#servicos">Serviços</a>
-  <a href="#brigada">Brigada</a>
-  <a href="#contato">Contato</a>
- </nav>
+  <a class="logo" href="#inicio">
+    <img src="assets/logo-alpha-fire.jpg" alt="Alpha Fire">
+  </a>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#empresa">Empresa</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#brigada">Brigada</a>
+    <a href="#contato">Contato</a>
+  </nav>
 </header>
 
 <main>
+
 <section class="hero" id="inicio">
- <div class="hero-content">
-  <span class="tag">Segurança e prevenção</span>
-  <h1>Proteção contra incêndios começa com prevenção.</h1>
-  <p>Soluções completas em segurança contra incêndio para empresas, condomínios e estabelecimentos comerciais.</p>
-  <a class="btn" href="https://wa.me/5516991667080?text=Olá! Gostaria de conhecer os serviços da Alpha Fire." target="_blank">Solicite um orçamento</a>
- </div>
+  <div class="hero-content">
+    <span class="tag">Segurança e prevenção</span>
+    <h1>Proteção contra incêndios começa com prevenção.</h1>
+    <p>Soluções completas em segurança contra incêndio para empresas, condomínios e estabelecimentos comerciais.</p>
+    <a class="btn" href="https://wa.me/5516991667080?text=Olá! Gostaria de solicitar um orçamento." target="_blank">
+      Solicite um orçamento
+    </a>
+  </div>
 </section>
 
 <section class="about" id="empresa">
- <div class="about-grid">
-  <div>
-   <span class="tag">Conheça a Alpha Fire</span>
-   <h2>Gestão e prevenção contra incêndio</h2>
-   <p>A Alpha Fire atua com soluções voltadas à prevenção e proteção contra incêndios, auxiliando empresas e condomínios a manterem seus sistemas de segurança em conformidade.</p>
-   <p>Nosso compromisso é oferecer atendimento responsável, orientação técnica e serviços que contribuam para a proteção de vidas e patrimônios.</p>
-   <a class="btn" href="#contato">Fale com nossa equipe</a>
+  <div class="about-grid">
+    <div>
+      <span class="tag">Conheça a Alpha Fire</span>
+      <h2>Gestão e prevenção contra incêndio</h2>
+      <p>A Alpha Fire oferece soluções voltadas à prevenção e proteção contra incêndios, auxiliando empresas e condomínios na segurança de pessoas e patrimônios.</p>
+      <p>Trabalhamos com responsabilidade, orientação técnica e compromisso com a segurança.</p>
+      <a class="btn" href="#contato">Conheça nossos serviços</a>
+    </div>
+    <div class="about-image"></div>
   </div>
-  <div class="about-image"></div>
- </div>
 </section>
 
 <section class="services" id="servicos">
- <div class="section-title">
-  <span>O que fazemos</span>
-  <h2>Nossos serviços</h2>
-  <p>Soluções para proteger pessoas, empresas e patrimônios.</p>
- </div>
- <div class="cards">
-  <article class="card">
-   <div class="symbol">🧯</div>
-   <h3>Extintores</h3>
-   <p>Venda, inspeção, manutenção e recarga de extintores de incêndio.</p>
-  </article>
-  <article class="card">
-   <div class="symbol">📋</div>
-   <h3>AVCB e CLCB</h3>
-   <p>Assessoria e acompanhamento dos processos de regularização junto ao Corpo de Bombeiros.</p>
-  </article>
-  <article class="card">
-   <div class="symbol">👨‍🚒</div>
-   <h3>Brigada de incêndio</h3>
-   <p>Treinamentos teóricos e práticos para capacitação de brigadistas.</p>
-  </article>
-  <article class="card">
-   <div class="symbol">🔍</div>
-   <h3>Inspeções técnicas</h3>
-   <p>Verificação dos equipamentos e sistemas de prevenção e combate a incêndios.</p>
-  </article>
-  <article class="card">
-   <div class="symbol">🚒</div>
-   <h3>Equipamentos</h3>
-   <p>Fornecimento de equipamentos e acessórios de segurança contra incêndio.</p>
-  </article>
-  <article class="card">
-   <div class="symbol">📑</div>
-   <h3>Assessoria técnica</h3>
-   <p>Orientação e apoio na documentação e adequação das medidas de segurança.</p>
-  </article>
- </div>
+  <div class="section-title">
+    <span class="tag">O que fazemos</span>
+    <h2>Nossos serviços</h2>
+    <p>Soluções completas para sua segurança.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <div class="symbol">🧯</div>
+      <h3>Extintores</h3>
+      <p>Venda, inspeção, manutenção e recarga de extintores de incêndio.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">📋</div>
+      <h3>AVCB e CLCB</h3>
+      <p>Assessoria e acompanhamento de processos de regularização junto ao Corpo de Bombeiros.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">👨‍🚒</div>
+      <h3>Brigada de incêndio</h3>
+      <p>Treinamentos teóricos e práticos para capacitação de brigadistas.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">🔍</div>
+      <h3>Inspeções técnicas</h3>
+      <p>Verificação de equipamentos e sistemas de prevenção contra incêndios.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">🚒</div>
+      <h3>Equipamentos</h3>
+      <p>Fornecimento de equipamentos e acessórios de segurança.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">📑</div>
+      <h3>Assessoria técnica</h3>
+      <p>Orientação e apoio na documentação de segurança contra incêndio.</p>
+    </article>
+  </div>
 </section>
 
 <section class="training" id="brigada">
- <div class="training-grid">
-  <div class="training-image"></div>
-  <div>
-   <span class="tag">Capacitação na prática</span>
-   <h2>Treinamento de brigada de incêndio</h2>
-   <p>Preparar pessoas para agir corretamente em situações de emergência é fundamental para a segurança de todos.</p>
-   <ul>
-    <li>Prevenção e combate a princípios de incêndio</li>
-    <li>Utilização correta de extintores</li>
-    <li>Procedimentos de abandono de área</li>
-    <li>Noções de primeiros socorros</li>
-    <li>Simulados e atividades práticas</li>
-   </ul>
-   <a class="btn" href="https://wa.me/5516991667080?text=Olá! Gostaria de informações sobre treinamento de brigada." target="_blank">Consultar treinamento</a>
+  <div class="training-grid">
+    <div class="training-image"></div>
+    <div>
+      <span class="tag">Capacitação na prática</span>
+      <h2>Treinamento de brigada de incêndio</h2>
+      <p>Preparar pessoas para agir corretamente em situações de emergência é fundamental para proteger vidas.</p>
+
+      <ul>
+        <li>Prevenção e combate a princípios de incêndio</li>
+        <li>Utilização correta de extintores</li>
+        <li>Procedimentos de abandono de área</li>
+        <li>Noções de primeiros socorros</li>
+        <li>Simulados e atividades práticas</li>
+      </ul>
+
+      <a class="btn" href="https://wa.me/5516991667080?text=Olá! Gostaria de informações sobre treinamento de brigada." target="_blank">
+        Consultar treinamento
+      </a>
+    </div>
   </div>
- </div>
 </section>
 
-<section class="differentials">
- <div class="section-title">
-  <span>Nosso compromisso</span>
-  <h2>Por que escolher a Alpha Fire?</h2>
- </div>
- <div class="differentials-grid">
-  <div class="differential">
-   <strong>Segurança</strong>
-   <p>Prioridade na proteção de vidas e patrimônios.</p>
+<section>
+  <div class="section-title">
+    <span class="tag">Nosso compromisso</span>
+    <h2>Por que escolher a Alpha Fire?</h2>
   </div>
-  <div class="differential">
-   <strong>Responsabilidade</strong>
-   <p>Atendimento com atenção e compromisso.</p>
+
+  <div class="differentials-grid">
+    <div class="differential">
+      <h3>Segurança</h3>
+      <p>Proteção de vidas e patrimônios.</p>
+    </div>
+    <div class="differential">
+      <h3>Responsabilidade</h3>
+      <p>Atendimento com atenção e compromisso.</p>
+    </div>
+    <div class="differential">
+      <h3>Prevenção</h3>
+      <p>Foco na redução de riscos.</p>
+    </div>
+    <div class="differential">
+      <h3>Atendimento</h3>
+      <p>Soluções adequadas a cada cliente.</p>
+    </div>
   </div>
-  <div class="differential">
-   <strong>Prevenção</strong>
-   <p>Foco na redução de riscos e preparação.</p>
-  </div>
-  <div class="differential">
-   <strong>Atendimento</strong>
-   <p>Soluções adequadas às necessidades de cada cliente.</p>
-  </div>
- </div>
 </section>
 
 <section class="contact" id="contato">
- <span class="tag">Estamos à disposição</span>
- <h2>Vamos cuidar da sua segurança?</h2>
- <p>Entre em contato com a Alpha Fire e solicite uma avaliação ou orçamento.</p>
- <a class="btn" href="https://wa.me/5516991667080?text=Olá! Gostaria de solicitar um orçamento da Alpha Fire." target="_blank">Fale pelo WhatsApp</a>
- <div class="contact-info">
-  <p><strong>Telefone:</strong> (16) 99166-7080</p>
-  <p><strong>E-mail:</strong> alphafire.sst@hotmail.com</p>
-  <p><strong>Endereço:</strong> Av. Rio Pardo, nº 18 – Ribeirão Preto/SP</p>
- </div>
+  <span class="tag">Fale conosco</span>
+  <h2>Vamos cuidar da sua segurança?</h2>
+  <p>Entre em contato e solicite seu orçamento.</p>
+
+  <a class="btn" href="https://wa.me/5516991667080?text=Olá! Gostaria de solicitar um orçamento da Alpha Fire." target="_blank">
+    Fale pelo WhatsApp
+  </a>
+
+  <div class="contact-info">
+    <p><strong>Telefone:</strong> (16) 99166-7080</p>
+    <p><strong>E-mail:</strong> alphafire.sst@hotmail.com</p>
+    <p><strong>Endereço:</strong> Av. Rio Pardo, nº 18 – Ribeirão Preto/SP</p>
+  </div>
 </section>
+
 </main>
 
 <footer>
- <p>© 2026 Alpha Fire – Gestão e Prevenção Contra Incêndio.</p>
- <p>Segurança começa com prevenção.</p>
+  <p>© 2026 Alpha Fire – Gestão e Prevenção Contra Incêndio.</p>
+  <p>Segurança começa com prevenção.</p>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/5516991667080" target="_blank">WhatsApp</a>
+<a class="whatsapp" href="https://wa.me/5516991667080" target="_blank">
+  WhatsApp
+</a>
 
 </body>
 </html>
